@@ -1,0 +1,13 @@
+# ninja log v5
+0	912	8020138060272083	CMakeFiles/project_01.dir/main.cpp.obj	b1f2110f3dd092dd
+915	1310	8020138064203068	project_01.exe	f8b8ed110add02b4
+13	888	8020144131778643	CMakeFiles/project_01.dir/main.cpp.obj	b1f2110f3dd092dd
+889	1133	8020144134095884	project_01.exe	f8b8ed110add02b4
+6	782	8020144432364205	CMakeFiles/project_01.dir/main.cpp.obj	b1f2110f3dd092dd
+784	983	8020144434336621	project_01.exe	f8b8ed110add02b4
+9	780	8020144971114907	CMakeFiles/project_01.dir/main.cpp.obj	b1f2110f3dd092dd
+780	1071	8020144973897469	project_01.exe	f8b8ed110add02b4
+5	980	8020147783207582	CMakeFiles/project_01.dir/main.cpp.obj	b1f2110f3dd092dd
+981	1189	8020147785205009	project_01.exe	f8b8ed110add02b4
+7	889	8020148223972470	CMakeFiles/project_01.dir/main.cpp.obj	b1f2110f3dd092dd
+890	1112	8020148226424072	project_01.exe	f8b8ed110add02b4

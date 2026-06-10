@@ -1,0 +1,3 @@
+D:/Desktop/all/code/cpp/classes/classes_1405/cpp_221/j05/project_04/cmake-build-debug/CMakeFiles/project_04.dir
+D:/Desktop/all/code/cpp/classes/classes_1405/cpp_221/j05/project_04/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/Desktop/all/code/cpp/classes/classes_1405/cpp_221/j05/project_04/cmake-build-debug/CMakeFiles/rebuild_cache.dir

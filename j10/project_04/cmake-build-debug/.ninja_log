@@ -1,0 +1,17 @@
+# ninja log v5
+1	999	8024519329201592	CMakeFiles/project_04.dir/main.cpp.obj	adf6c3d62b950e02
+1004	1257	8024519331713233	project_04.exe	dee3085cbaa98d6
+18	718	8024519829104819	CMakeFiles/project_04.dir/main.cpp.obj	adf6c3d62b950e02
+719	946	8024519831370273	project_04.exe	dee3085cbaa98d6
+6	726	8024519975567667	CMakeFiles/project_04.dir/main.cpp.obj	adf6c3d62b950e02
+727	956	8024519977826960	project_04.exe	dee3085cbaa98d6
+4	691	8024520190839478	CMakeFiles/project_04.dir/main.cpp.obj	adf6c3d62b950e02
+692	904	8024520192828504	project_04.exe	dee3085cbaa98d6
+6	791	8024520530797408	CMakeFiles/project_04.dir/main.cpp.obj	adf6c3d62b950e02
+792	1042	8024520533143081	project_04.exe	dee3085cbaa98d6
+3	748	8024521758025276	CMakeFiles/project_04.dir/main.cpp.obj	adf6c3d62b950e02
+750	935	8024521759937971	project_04.exe	dee3085cbaa98d6
+3	658	8024521872563377	CMakeFiles/project_04.dir/main.cpp.obj	adf6c3d62b950e02
+660	918	8024521875072058	project_04.exe	dee3085cbaa98d6
+8	736	8024522169050822	CMakeFiles/project_04.dir/main.cpp.obj	adf6c3d62b950e02
+737	1032	8024522171729958	project_04.exe	dee3085cbaa98d6
